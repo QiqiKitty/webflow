@@ -4,7 +4,7 @@
 #      或在 PowerShell 里： powershell -ExecutionPolicy Bypass -File "启动预览.ps1"
 #
 # 会启动一个静态服务器并打开浏览器；关掉这个窗口（或按 Ctrl+C）就停止。
-# 线上版不需要这个脚本： https://forbitliang.github.io/webflow/
+# 线上版不需要这个脚本： https://qiqikitty.github.io/webflow/
 
 $ErrorActionPreference = 'Stop'
 $dir  = $PSScriptRoot
@@ -25,7 +25,7 @@ Set-Location $dir
 
 Write-Host ''
 Write-Host "  本地预览已启动： $url" -ForegroundColor Cyan
-Write-Host "  线上版：         https://forbitliang.github.io/webflow/" -ForegroundColor DarkGray
+Write-Host "  线上版：         https://qiqikitty.github.io/webflow/" -ForegroundColor DarkGray
 Write-Host ''
 Write-Host '  按 Ctrl+C 停止（或直接关掉这个窗口）' -ForegroundColor DarkGray
 Write-Host ''

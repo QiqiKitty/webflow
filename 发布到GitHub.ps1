@@ -5,11 +5,11 @@
 #
 # 脚本会：初始化本地仓库 → 创建公开仓库 → 推送代码 → 打印开启 GitHub Pages 的步骤
 #
-# 仓库名是 webflow，所以线上地址是：https://forbitliang.github.io/webflow/
+# 仓库名是 webflow，所以线上地址是：https://qiqikitty.github.io/webflow/
 # 注意：本项目所有资源都是相对路径，部署在子路径 /webflow/ 下也能正常工作，无需改动。
 
 $ErrorActionPreference = 'Stop'
-$user = 'ForbitLiang'
+$user = 'QiqiKitty'
 $repo = 'webflow'
 $dir  = $PSScriptRoot
 

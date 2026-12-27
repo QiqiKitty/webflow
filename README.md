@@ -1,6 +1,6 @@
 # flow — 一池水，一点声音，一块白板
 
-> ### 🔗 在线访问 → **<https://forbitliang.github.io/webflow/>**
+> ### 🔗 在线访问 → **<https://qiqikitty.github.io/webflow/>**
 >
 > 托管在 GitHub Pages。手机也能开，但触摸端没有 hover，涟漪要拖动才出。
 
@@ -16,7 +16,7 @@
 
 ## 快速开始
 
-**方式一：直接打开线上版** —— <https://forbitliang.github.io/webflow/>
+**方式一：直接打开线上版** —— <https://qiqikitty.github.io/webflow/>
 
 **方式二：本地双击 `index.html`** —— 用的是传统 `<script>`（非 ES module），`file://` 下也能跑。快速看一眼足够了；但浏览器的 `file://` 存储策略可能让白板内容无法跨刷新保存，要持久化就用下面两种方式。
 
@@ -355,7 +355,7 @@ node tools/preview.js --strip              # 一天 12 个时刻的联络表
 
 ## 部署到 GitHub Pages
 
-线上地址：**https://forbitliang.github.io/webflow/**（仓库名 `webflow`）
+线上地址：**https://qiqikitty.github.io/webflow/**（仓库名 `webflow`）
 
 ```powershell
 powershell -ExecutionPolicy Bypass -File "发布到GitHub.ps1"
@@ -369,7 +369,7 @@ powershell -ExecutionPolicy Bypass -File "发布到GitHub.ps1"
 git init -b main
 git add -A
 git commit -m "flow: 程序化水景 + 程序化音景 + 多页白板"
-git remote add origin https://github.com/ForbitLiang/webflow.git
+git remote add origin https://github.com/QiqiKitty/webflow.git
 git push -u origin main
 ```
 
